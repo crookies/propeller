@@ -20,37 +20,37 @@ FoamFile
 //}
 
 
-innerCylinderSmall.obj
+innerCylinderSmall.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }
 
 
-outerCylinder.obj
+outerCylinder.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }
 
 
-propellerStem1.obj
+propellerStem1.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }
 
 
-propellerStem2.obj
+propellerStem2.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }
 
 
-propellerStem3.obj
+propellerStem3.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }
 
 
-propellerTip.obj
+propellerTip.stl
 {
     #include "surfaceFeatureExtractDictDefaults"
 }

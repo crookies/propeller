@@ -6,15 +6,15 @@ cd "${0%/*}" || exit                                # Run from this directory
 if notTest "$@"
 then
 
-    ./Allrun.pre
+    ./Allrun.pre || { echo "Error running Allrun.pre"; exit 1; }
 
     restore0Dir
 
-    runApplication decomposePar
+    runApplication decomposePar || { echo "Error running decomposePar"; exit 1; }
 
-    runParallel $(getApplication)
+    runParallel $(getApplication) || { echo "Error running $(getApplication)"; exit 1; }
 
-    runApplication reconstructPar
+    runApplication reconstructPar || { echo "Error running reconstructPar"; exit 1; }
 
 fi
 

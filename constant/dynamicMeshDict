@@ -26,7 +26,7 @@ solidBodyMotionFunction  rotatingMotion;
 
 origin      (0 0 0);
 axis        (0 1 0);
-omega       158; // rad/s
+omega       125.66; // rad/s  (1200 RPM)
 
 
 // ************************************************************************* //

@@ -1,0 +1,9 @@
+# Exclude all log files
+log.*
+
+# Exclude processors followed by exactly two characters
+processor?/
+postprocessing/
+constant/extendedFeatureEdgeMesh/
+constant/polyMesh/
+
