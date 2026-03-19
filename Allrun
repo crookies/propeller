@@ -6,7 +6,7 @@ cd "${0%/*}" || exit                                # Run from this directory
 if notTest "$@"
 then
 
-    ./Allrun.pre || { echo "Error running Allrun.pre"; exit 1; }
+#     ./Allrun.pre || { echo "Error running Allrun.pre"; exit 1; }
 
     restore0Dir
 

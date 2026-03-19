@@ -1,0 +1,20 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2412                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+
+wallShear
+{
+    type            wallShearStress;
+    libs            ("libfieldFunctionObjects.so");
+    
+    // Target your specific patches using your regex
+    patches         ("propeller.*"); 
+    
+    // Output control matching your forces setup
+    writeControl    timeStep;
+    writeInterval   1; 
+}

@@ -1,0 +1,26 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2412                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+
+minPropellerPressure
+{
+    type            surfaceFieldValue;
+    libs            ("libfieldFunctionObjects.so");
+    
+    // Output control matching your forces setup
+    writeControl    timeStep;
+    writeInterval   1;
+    log             true;
+    
+    // Region definition using your regex
+    regionType      patch;
+    name            "propeller.*"; 
+    
+    // Operation
+    operation       min;
+    fields          (p);
+}

@@ -54,7 +54,9 @@ functions
     #include "surfaces"
     #include "forces"
     #include "AMIWeights"
-    #include "propellerInfo"
+    //#include "propellerInfo"  not used for turbine case
+    #include "minPropellerPressure"
+    #include "wallShear"
 }
 
 

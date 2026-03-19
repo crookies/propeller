@@ -28,7 +28,7 @@ patches
         patchInfo
         {
             type            cyclicAMI;
-            matchTolerance  0.001;
+            matchTolerance  0.003;
             neighbourPatch  AMI2;
             transform       noOrdering;
         }
@@ -42,7 +42,7 @@ patches
         patchInfo
         {
             type            cyclicAMI;
-            matchTolerance  0.001;
+            matchTolerance  0.003;
             neighbourPatch  AMI1;
             transform       noOrdering;
         }

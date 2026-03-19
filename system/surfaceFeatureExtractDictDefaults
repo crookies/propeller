@@ -5,7 +5,7 @@ extractionMethod    extractFromSurface;
 // than includedAngle as features
 // - 0  : selects no edges
 // - 180: selects all edges
-includedAngle       120;
+includedAngle       120;    //Reduced from 150 in example
 
 
 trimFeatures
