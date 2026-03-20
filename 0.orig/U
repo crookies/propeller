@@ -25,7 +25,7 @@ boundaryField
     inlet
     {
         type            fixedValue;
-        value           uniform (0 -3.086 0); // 6 knots
+        value           uniform (0 -3.601 0); // 7 knots
     }
 
     outlet

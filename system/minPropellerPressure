@@ -10,6 +10,7 @@ minPropellerPressure
 {
     type            surfaceFieldValue;
     libs            ("libfieldFunctionObjects.so");
+    writeFields     false;
     
     // Output control matching your forces setup
     writeControl    timeStep;
@@ -18,7 +19,7 @@ minPropellerPressure
     
     // Region definition using your regex
     regionType      patch;
-    name            "propeller.*"; 
+        names           (propellerTip propellerStem1 propellerStem2 propellerStem3);
     
     // Operation
     operation       min;
