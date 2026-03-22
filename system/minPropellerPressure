@@ -17,9 +17,9 @@ minPropellerPressure
     writeInterval   1;
     log             true;
     
-    // Region definition using your regex
+        // Region definition
     regionType      patch;
-        names           (propellerTip propellerStem1 propellerStem2 propellerStem3);
+        names           (propellerTip);
     
     // Operation
     operation       min;

@@ -26,7 +26,7 @@ propellerInfo1
     rotationMode    specified;
 
     // rotationMode = specified:
-    origin          (0 -0.1 0);
+    origin          (0 -0.14 0);
     n               23.3333;    // rev/s  (1400 RPM)
     axis            (0 1 0);
 

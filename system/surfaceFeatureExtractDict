@@ -32,24 +32,6 @@ outerCylinder.stl
 }
 
 
-propellerStem1.stl
-{
-    #include "surfaceFeatureExtractDictDefaults"
-}
-
-
-propellerStem2.stl
-{
-    #include "surfaceFeatureExtractDictDefaults"
-}
-
-
-propellerStem3.stl
-{
-    #include "surfaceFeatureExtractDictDefaults"
-}
-
-
 propellerTip.stl
 {
     #include "surfaceFeatureExtractDictDefaults"

@@ -48,21 +48,6 @@ geometry
         type        triSurfaceMesh;
         name        propellerTip;
     }
-    propellerStem1.stl
-    {
-        type        triSurfaceMesh;
-        name        propellerStem1;
-    }
-    propellerStem2.stl
-    {
-        type        triSurfaceMesh;
-        name        propellerStem2;
-    }
-    propellerStem3.stl
-    {
-        type        triSurfaceMesh;
-        name        propellerStem3;
-    }
 }
 
 
@@ -124,18 +109,6 @@ castellatedMeshControls
             file        "propellerTip.eMesh";
             level       5;
         }
-//        {
-//            file        "propellerStem1.eMesh";
-//            level       5;
-//        }
-        {
-            file        "propellerStem2.eMesh";
-            level       5;
-        }
-        {
-            file        "propellerStem3.eMesh";
-            level       5;
-        }
     );
 
 
@@ -167,18 +140,6 @@ castellatedMeshControls
         propellerTip
         {
             level       (5 6);
-        }
-        propellerStem1
-        {
-            level       (4 5);
-        }
-        propellerStem2
-        {
-            level       (4 5);
-        }
-        propellerStem3
-        {
-            level       (4 5);
         }
     }
 
