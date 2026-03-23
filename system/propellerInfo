@@ -27,7 +27,7 @@ propellerInfo1
 
     // rotationMode = specified:
     origin          (0 -0.14 0);
-    n               23.3333;    // rev/s  (1400 RPM)
+    n               26.6667;    // rev/s  (1600 RPM)
     axis            (0 1 0);
 
     // Optionally write wake text files
